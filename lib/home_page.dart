@@ -46,9 +46,9 @@ class HomePage extends StatelessWidget {
               SizedBox(height: 20,),
               Container(
                 height: 170,
-                width: 400,
+                width: MediaQuery.of(context).size.width,
                 decoration: BoxDecoration(
-                  borderRadius: BorderRadius.circular(15),
+                  borderRadius: BorderRadius.circular(50),
                   image: DecorationImage(image: AssetImage("assets/images/60111.jpg")),
                 ),
               ),//1st picture text
@@ -86,8 +86,6 @@ class HomePage extends StatelessWidget {
                           color: Colors.green,
                           fontWeight: FontWeight.w300,
                         ),),
-
-
                       ],
                     ),
                     Divider(
